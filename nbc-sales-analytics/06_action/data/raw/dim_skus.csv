@@ -1,0 +1,11 @@
+sku_id,sku_name,category,unit_hpp,unit_hrg,launch_date,is_active
+SKU001,NBC Sparkling Water 600ml,Sparkling,3200,5500,2022-01-01,1
+SKU002,NBC Sparkling Water 1500ml,Sparkling,5800,9500,2022-01-01,1
+SKU003,NBC Green Tea RTD 350ml,Tea,2100,4000,2022-01-01,1
+SKU004,NBC Green Tea RTD 1000ml,Tea,4500,8000,2022-01-01,1
+SKU005,NBC Isotonic Sport 500ml,Isotonic,2800,5000,2022-01-01,1
+SKU006,NBC Isotonic Sport 1000ml,Isotonic,4800,8500,2022-01-01,1
+SKU007,NBC Mineral Water 600ml,Mineral,1200,2500,2022-01-01,1
+SKU008,NBC Mineral Water 1500ml,Mineral,1800,3500,2022-01-01,1
+SKU009,NBC Mineral Water 19L,Mineral,8500,14000,2022-01-01,1
+SKU010,NBC Energy Drink 250ml,Energy,4200,7000,2022-01-01,1

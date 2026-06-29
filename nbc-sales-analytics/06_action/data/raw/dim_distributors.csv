@@ -1,0 +1,115 @@
+distributor_id,distributor_name,region_id,region_name,tier,channel_id,join_date,city,is_active
+D0001,CV Berkah Mandiri Jawa,R01,Jawa Barat,Silver,CH03,2021-01-26,Jawa Barat,1
+D0002,PT Surya Agung Perdana Jawa,R01,Jawa Barat,Bronze,CH01,2021-04-15,Jawa Barat,1
+D0003,CV Sumber Rejeki Jawa,R01,Jawa Barat,Bronze,CH01,2021-01-31,Jawa Barat,1
+D0004,PT Fortuna Niaga Jawa,R01,Jawa Barat,Silver,CH01,2022-09-09,Jawa Barat,1
+D0005,CV Sukses Makmur Jawa,R01,Jawa Barat,Gold,CH02,2022-03-06,Jawa Barat,1
+D0006,PT Anugerah Sejahtera Jawa,R01,Jawa Barat,Gold,CH02,2021-01-07,Jawa Barat,1
+D0007,PT Mandiri Perkasa Jawa,R01,Jawa Barat,Gold,CH02,2021-10-12,Jawa Barat,1
+D0008,PT Mandiri Perkasa Jawa,R01,Jawa Barat,Bronze,CH01,2021-04-15,Jawa Barat,1
+D0009,CV Usaha Maju Bersama Jawa,R01,Jawa Barat,Silver,CH03,2021-12-19,Jawa Barat,1
+D0010,PT Metro Distribusi Jawa,R01,Jawa Barat,Bronze,CH01,2022-07-04,Jawa Barat,1
+D0011,PT Bintang Raya Jawa,R01,Jawa Barat,Gold,CH03,2021-03-22,Jawa Barat,1
+D0012,CV Pratama Distribusi Jawa,R01,Jawa Barat,Bronze,CH02,2022-01-06,Jawa Barat,1
+D0013,CV Sumber Rejeki Jawa,R01,Jawa Barat,Bronze,CH02,2022-11-09,Jawa Barat,1
+D0014,PT Nusantara Niaga Jawa,R01,Jawa Barat,Silver,CH01,2021-08-27,Jawa Barat,1
+D0015,PT Metro Distribusi Jawa,R01,Jawa Barat,Gold,CH03,2022-10-13,Jawa Barat,1
+D0016,PT Prima Distribusi Jawa,R02,Jawa Tengah,Gold,CH03,2022-11-18,Jawa Tengah,1
+D0017,PT Nusantara Niaga Jawa,R02,Jawa Tengah,Silver,CH02,2022-09-16,Jawa Tengah,1
+D0018,CV Karya Bersama Jawa,R02,Jawa Tengah,Silver,CH04,2021-06-17,Jawa Tengah,1
+D0019,CV Sukses Makmur Jawa,R02,Jawa Tengah,Silver,CH03,2021-08-13,Jawa Tengah,1
+D0020,CV Sumber Rejeki Jawa,R02,Jawa Tengah,Silver,CH01,2021-08-23,Jawa Tengah,1
+D0021,PT Bintang Raya Jawa,R02,Jawa Tengah,Silver,CH01,2021-10-02,Jawa Tengah,1
+D0022,PT Gemilang Usaha Jawa,R02,Jawa Tengah,Gold,CH02,2021-11-19,Jawa Tengah,1
+D0023,PT Bintang Raya Jawa,R02,Jawa Tengah,Silver,CH04,2022-10-21,Jawa Tengah,1
+D0024,PT Surya Agung Perdana Jawa,R02,Jawa Tengah,Silver,CH03,2021-09-10,Jawa Tengah,1
+D0025,CV Sinar Terang Jawa,R02,Jawa Tengah,Silver,CH04,2022-08-21,Jawa Tengah,1
+D0026,PT Surya Agung Perdana Jawa,R02,Jawa Tengah,Bronze,CH04,2022-06-06,Jawa Tengah,1
+D0027,CV Sumber Rejeki Jawa,R02,Jawa Tengah,Gold,CH02,2021-04-23,Jawa Tengah,1
+D0028,CV Sinar Terang Jawa,R03,Jawa Timur,Silver,CH01,2022-09-03,Jawa Timur,1
+D0029,CV Pratama Distribusi Jawa,R03,Jawa Timur,Silver,CH03,2022-04-25,Jawa Timur,1
+D0030,PT Maju Jaya Distribusi Jawa,R03,Jawa Timur,Gold,CH01,2022-11-28,Jawa Timur,1
+D0031,CV Sukses Makmur Jawa,R03,Jawa Timur,Silver,CH03,2021-10-01,Jawa Timur,1
+D0032,CV Sinar Terang Jawa,R03,Jawa Timur,Gold,CH04,2021-06-11,Jawa Timur,0
+D0033,PT Anugerah Sejahtera Jawa,R03,Jawa Timur,Gold,CH02,2022-05-28,Jawa Timur,1
+D0034,CV Berkah Mandiri Jawa,R03,Jawa Timur,Bronze,CH03,2022-10-03,Jawa Timur,1
+D0035,PT Fortuna Niaga Jawa,R03,Jawa Timur,Bronze,CH02,2022-09-16,Jawa Timur,1
+D0036,CV Citra Usaha Jawa,R03,Jawa Timur,Bronze,CH01,2022-07-07,Jawa Timur,1
+D0037,CV Abadi Jaya Jawa,R03,Jawa Timur,Silver,CH01,2021-01-20,Jawa Timur,1
+D0038,CV Duta Niaga Jawa,R03,Jawa Timur,Gold,CH01,2021-09-03,Jawa Timur,1
+D0039,PT Gemilang Usaha Jawa,R03,Jawa Timur,Bronze,CH01,2021-03-22,Jawa Timur,1
+D0040,PT Nusantara Niaga Jawa,R03,Jawa Timur,Silver,CH02,2022-06-30,Jawa Timur,1
+D0041,CV Abadi Jaya Jawa,R03,Jawa Timur,Gold,CH02,2022-07-17,Jawa Timur,1
+D0042,CV Pratama Distribusi Jawa,R03,Jawa Timur,Silver,CH02,2022-03-10,Jawa Timur,1
+D0043,PT Prima Distribusi Jawa,R03,Jawa Timur,Gold,CH03,2023-01-01,Jawa Timur,1
+D0044,CV Usaha Maju Bersama Sumatera,R04,Sumatera Utara,Bronze,CH04,2022-03-25,Sumatera Utara,1
+D0045,CV Karya Bersama Sumatera,R04,Sumatera Utara,Silver,CH03,2021-03-07,Sumatera Utara,0
+D0046,CV Sukses Makmur Sumatera,R04,Sumatera Utara,Bronze,CH02,2021-08-24,Sumatera Utara,0
+D0047,CV Sumber Rejeki Sumatera,R04,Sumatera Utara,Silver,CH01,2021-08-23,Sumatera Utara,1
+D0048,PT Mandiri Perkasa Sumatera,R04,Sumatera Utara,Silver,CH02,2021-03-14,Sumatera Utara,1
+D0049,CV Abadi Jaya Sumatera,R04,Sumatera Utara,Silver,CH02,2021-08-08,Sumatera Utara,1
+D0050,PT Gemilang Usaha Sumatera,R04,Sumatera Utara,Gold,CH04,2022-08-14,Sumatera Utara,1
+D0051,CV Abadi Jaya Sumatera,R04,Sumatera Utara,Bronze,CH02,2022-02-21,Sumatera Utara,1
+D0052,CV Sinar Terang Sumatera,R04,Sumatera Utara,Bronze,CH04,2021-12-29,Sumatera Utara,1
+D0053,CV Sumber Rejeki Sumatera,R04,Sumatera Utara,Bronze,CH01,2022-11-21,Sumatera Utara,0
+D0054,PT Mandiri Perkasa Sumatera,R04,Sumatera Utara,Bronze,CH02,2021-04-22,Sumatera Utara,1
+D0055,CV Sukses Makmur Sumatera,R04,Sumatera Utara,Silver,CH02,2022-04-05,Sumatera Utara,1
+D0056,PT Anugerah Sejahtera Sumatera,R04,Sumatera Utara,Bronze,CH02,2022-04-19,Sumatera Utara,1
+D0057,PT Nusantara Niaga Sumatera,R04,Sumatera Utara,Gold,CH01,2022-03-30,Sumatera Utara,0
+D0058,CV Sukses Makmur Sumatera,R04,Sumatera Utara,Gold,CH01,2021-01-16,Sumatera Utara,1
+D0059,CV Karya Bersama Sumatera,R05,Sumatera Selatan,Gold,CH04,2021-06-20,Sumatera Selatan,1
+D0060,PT Prima Distribusi Sumatera,R05,Sumatera Selatan,Silver,CH01,2022-02-15,Sumatera Selatan,1
+D0061,PT Maju Jaya Distribusi Sumatera,R05,Sumatera Selatan,Silver,CH03,2022-02-04,Sumatera Selatan,1
+D0062,PT Metro Distribusi Sumatera,R05,Sumatera Selatan,Silver,CH04,2021-10-20,Sumatera Selatan,1
+D0063,CV Sukses Makmur Sumatera,R05,Sumatera Selatan,Bronze,CH04,2022-11-09,Sumatera Selatan,1
+D0064,CV Duta Niaga Sumatera,R05,Sumatera Selatan,Silver,CH01,2021-08-11,Sumatera Selatan,1
+D0065,CV Sukses Makmur Sumatera,R05,Sumatera Selatan,Silver,CH03,2021-03-04,Sumatera Selatan,0
+D0066,PT Gemilang Usaha Sumatera,R05,Sumatera Selatan,Silver,CH02,2022-05-04,Sumatera Selatan,0
+D0067,PT Fortuna Niaga Sumatera,R05,Sumatera Selatan,Gold,CH02,2021-03-24,Sumatera Selatan,0
+D0068,PT Nusantara Niaga Sumatera,R05,Sumatera Selatan,Bronze,CH02,2022-11-23,Sumatera Selatan,1
+D0069,PT Gemilang Usaha Sumatera,R05,Sumatera Selatan,Gold,CH01,2021-09-10,Sumatera Selatan,1
+D0070,CV Sinar Terang Sumatera,R05,Sumatera Selatan,Bronze,CH03,2022-11-05,Sumatera Selatan,1
+D0071,PT Prima Distribusi Sumatera,R05,Sumatera Selatan,Bronze,CH03,2022-11-17,Sumatera Selatan,1
+D0072,PT Bintang Raya Sumatera,R05,Sumatera Selatan,Gold,CH03,2021-05-15,Sumatera Selatan,1
+D0073,PT Nusantara Niaga Sumatera,R05,Sumatera Selatan,Gold,CH04,2021-01-10,Sumatera Selatan,1
+D0074,PT Gemilang Usaha Sumatera,R05,Sumatera Selatan,Bronze,CH01,2021-04-13,Sumatera Selatan,1
+D0075,PT Anugerah Sejahtera Kalimantan,R06,Kalimantan Timur,Bronze,CH03,2021-05-16,Kalimantan Timur,1
+D0076,CV Karya Bersama Kalimantan,R06,Kalimantan Timur,Bronze,CH03,2022-01-14,Kalimantan Timur,1
+D0077,CV Sukses Makmur Kalimantan,R06,Kalimantan Timur,Bronze,CH03,2022-12-22,Kalimantan Timur,1
+D0078,PT Fortuna Niaga Kalimantan,R06,Kalimantan Timur,Gold,CH03,2021-01-09,Kalimantan Timur,1
+D0079,CV Berkah Mandiri Kalimantan,R06,Kalimantan Timur,Silver,CH03,2021-05-18,Kalimantan Timur,1
+D0080,CV Berkah Mandiri Kalimantan,R06,Kalimantan Timur,Gold,CH02,2022-07-21,Kalimantan Timur,1
+D0081,CV Pratama Distribusi Kalimantan,R06,Kalimantan Timur,Bronze,CH03,2021-08-04,Kalimantan Timur,1
+D0082,PT Anugerah Sejahtera Kalimantan,R06,Kalimantan Timur,Silver,CH04,2022-06-02,Kalimantan Timur,1
+D0083,CV Sumber Rejeki Kalimantan,R06,Kalimantan Timur,Silver,CH04,2021-04-05,Kalimantan Timur,1
+D0084,CV Sumber Rejeki Kalimantan,R06,Kalimantan Timur,Gold,CH03,2021-01-04,Kalimantan Timur,1
+D0085,PT Anugerah Sejahtera Kalimantan,R06,Kalimantan Timur,Silver,CH04,2021-06-15,Kalimantan Timur,1
+D0086,CV Sinar Terang Kalimantan,R06,Kalimantan Timur,Silver,CH01,2022-07-29,Kalimantan Timur,1
+D0087,PT Surya Agung Perdana Kalimantan,R06,Kalimantan Timur,Bronze,CH01,2022-07-13,Kalimantan Timur,1
+D0088,PT Gemilang Usaha Kalimantan,R06,Kalimantan Timur,Silver,CH02,2022-07-20,Kalimantan Timur,1
+D0089,CV Duta Niaga Kalimantan,R07,Kalimantan Selatan,Bronze,CH01,2022-01-09,Kalimantan Selatan,1
+D0090,PT Prima Distribusi Kalimantan,R07,Kalimantan Selatan,Silver,CH02,2022-11-30,Kalimantan Selatan,1
+D0091,CV Usaha Maju Bersama Kalimantan,R07,Kalimantan Selatan,Gold,CH04,2022-07-28,Kalimantan Selatan,1
+D0092,PT Surya Agung Perdana Kalimantan,R07,Kalimantan Selatan,Bronze,CH02,2021-08-31,Kalimantan Selatan,1
+D0093,CV Citra Usaha Kalimantan,R07,Kalimantan Selatan,Bronze,CH01,2022-02-27,Kalimantan Selatan,1
+D0094,PT Mandiri Perkasa Kalimantan,R07,Kalimantan Selatan,Silver,CH02,2022-02-26,Kalimantan Selatan,1
+D0095,CV Berkah Mandiri Kalimantan,R07,Kalimantan Selatan,Bronze,CH01,2022-01-27,Kalimantan Selatan,1
+D0096,CV Karya Bersama Kalimantan,R07,Kalimantan Selatan,Silver,CH04,2021-07-24,Kalimantan Selatan,1
+D0097,CV Karya Bersama Kalimantan,R07,Kalimantan Selatan,Silver,CH01,2021-08-17,Kalimantan Selatan,1
+D0098,PT Bintang Raya Kalimantan,R07,Kalimantan Selatan,Silver,CH03,2021-12-03,Kalimantan Selatan,1
+D0099,PT Anugerah Sejahtera Sulawesi,R08,Sulawesi Selatan,Gold,CH04,2021-12-26,Sulawesi Selatan,1
+D0100,CV Sukses Makmur Sulawesi,R08,Sulawesi Selatan,Gold,CH01,2021-12-06,Sulawesi Selatan,1
+D0101,PT Anugerah Sejahtera Sulawesi,R08,Sulawesi Selatan,Gold,CH03,2021-07-02,Sulawesi Selatan,0
+D0102,CV Pratama Distribusi Sulawesi,R08,Sulawesi Selatan,Silver,CH03,2022-03-21,Sulawesi Selatan,1
+D0103,PT Mandiri Perkasa Sulawesi,R08,Sulawesi Selatan,Silver,CH01,2022-03-23,Sulawesi Selatan,1
+D0104,PT Gemilang Usaha Sulawesi,R08,Sulawesi Selatan,Silver,CH03,2021-07-14,Sulawesi Selatan,0
+D0105,CV Sinar Terang Sulawesi,R08,Sulawesi Selatan,Bronze,CH02,2021-01-02,Sulawesi Selatan,1
+D0106,PT Nusantara Niaga Sulawesi,R08,Sulawesi Selatan,Silver,CH03,2022-11-12,Sulawesi Selatan,1
+D0107,CV Berkah Mandiri Sulawesi,R08,Sulawesi Selatan,Silver,CH03,2021-11-04,Sulawesi Selatan,1
+D0108,PT Mandiri Perkasa Sulawesi,R08,Sulawesi Selatan,Bronze,CH03,2022-02-17,Sulawesi Selatan,1
+D0109,PT Prima Distribusi Sulawesi,R08,Sulawesi Selatan,Silver,CH04,2022-03-07,Sulawesi Selatan,1
+D0110,CV Citra Usaha Sulawesi,R08,Sulawesi Selatan,Gold,CH03,2022-09-23,Sulawesi Selatan,1
+D0111,PT Maju Jaya Distribusi Sulawesi,R08,Sulawesi Selatan,Silver,CH03,2021-11-08,Sulawesi Selatan,1
+D0112,PT Gemilang Usaha Sulawesi,R08,Sulawesi Selatan,Gold,CH03,2022-09-14,Sulawesi Selatan,1
+D0113,PT Metro Distribusi Sulawesi,R08,Sulawesi Selatan,Bronze,CH02,2022-11-23,Sulawesi Selatan,1
+D0114,CV Citra Usaha Sulawesi,R08,Sulawesi Selatan,Bronze,CH01,2022-11-06,Sulawesi Selatan,1
